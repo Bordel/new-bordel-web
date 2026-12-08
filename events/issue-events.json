@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "meetup-20261215",
+    "title": "Meetup",
+    "start": "2026-12-15 17:00",
+    "durationMin": 180,
+    "type": "meetup",
+    "location": "Bordel",
+    "bring": "ideas, snacks, and your inner artist",
+    "description": "Come hang out, chat, and chill with us! We'll plan our next moves in Bordel, assembly for the upcoming Chaos Communication Congress and make custom pillows: paint them, embroider them, make them weird. 🛋️👾🧵✨",
+    "addedBy": "Ver0N1ke"
+  }
+]
